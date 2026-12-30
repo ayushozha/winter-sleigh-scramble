@@ -1,0 +1,17 @@
+{
+  "name": "winter-sleigh-scramble",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A runaway Christmas sleigh keeps flipping its cargo. Get the parcels back into delivery order.",
+  "homepage": "https://winterlabs.srv1165436.hstgr.cloud/sleigh-scramble/",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test projects/sleigh-scramble/rules.test.mjs",
+    "start": "python -m http.server 8090 --bind 127.0.0.1 --directory dist",
+    "e2e": "python test/flows.py sleigh-scramble"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
